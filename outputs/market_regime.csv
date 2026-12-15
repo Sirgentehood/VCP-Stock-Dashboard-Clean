@@ -1,2 +1,2 @@
 index_symbol,last_close,ma20,ma50,ma200,slope20_pct,slope50_pct,slope200_pct,ret_1m_pct,ret_3m_pct,drawdown_52w_pct,above_20,above_50,above_200,breadth_above_20_pct,breadth_above_50_pct,breadth_above_200_pct,breadth_stage2_pct,trend_score,breadth_score,regime_label
-^NSEI,25921.8,25677.43,24188.07,24008.15,0.004717,0.001944,3.6e-05,2.46,10.63,-1.54,True,True,True,43.01,51.19,44.84,26.72,21.0,2.5,strong_risk_on
+^NSEI,25978.85,25751.18,24319.55,24011.34,0.004159,0.002078,3.3e-05,2.72,11.03,-1.33,True,True,True,41.29,50.92,44.05,27.65,21.0,2.5,strong_risk_on
